@@ -1,0 +1,6 @@
+{
+  "name": "Gemini AI Workspace",
+  "description": "An elegant full-stack development sandbox powered by Google Gemini 3.5, featuring interactive chat, prompt engineering utilities, dynamic code solutions, and vision style analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
